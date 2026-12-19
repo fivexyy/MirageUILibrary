@@ -1,0 +1,12 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Mirage UI",
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "quickstart"
+      ]
+    }
+  ]
+}
