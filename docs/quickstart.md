@@ -3,7 +3,7 @@
 Load Mirage into your script using `loadstring`:
 
 ```lua
-local Mirage = loadstring(game:HttpGet("YOUR_RAW_URL_HERE"))()
+local Mirage = loadstring(game:HttpGet("https://raw.githubusercontent.com/fivexyy/MirageUILibrary/refs/heads/main/main/main.lua"))()
 ```
 
 ---
@@ -11,7 +11,7 @@ local Mirage = loadstring(game:HttpGet("YOUR_RAW_URL_HERE"))()
 ## Minimal Example
 
 ```lua
-local Mirage = loadstring(game:HttpGet("YOUR_RAW_URL_HERE"))()
+local Mirage = loadstring(game:HttpGet("https://raw.githubusercontent.com/fivexyy/MirageUILibrary/refs/heads/main/main/main.lua"))()
 
 -- 1. Create Window
 local Window = Mirage:CreateWindow({
